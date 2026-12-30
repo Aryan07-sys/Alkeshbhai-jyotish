@@ -1,26 +1,102 @@
+
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --cream: #fbf8f1;
+  --ivory: #fffdf8;
+  --gold: #b98235;
+  --gold-light: #e7c994;
+  --brown: #422e22;
+  --muted: #827466;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: var(--cream);
+  color: var(--brown);
+  font-family: var(--font-body), sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading), serif;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--gold-light);
+  color: var(--brown);
+}
+
+.hero-background {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 248, 237, 0.97) 0%,
+      rgba(255, 248, 237, 0.87) 37%,
+      rgba(255, 248, 237, 0.08) 70%,
+      rgba(255, 248, 237, 0.02) 100%
+    ),
+    url("/images/vedic-hero.png");
+
+  background-size: cover;
+  background-position: center center;
+}
+
+.gold-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 27px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #a96808, #c38419);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.gold-button:hover {
+  background: #956629;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .hero-background {
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(255, 248, 237, 0.98) 0%,
+        rgba(255, 248, 237, 0.94) 52%,
+        rgba(255, 248, 237, 0.50) 100%
+      ),
+      url("/images/vedic-hero.png");
+
+    background-position: 65% center;
+  }
+  .hero-background h1 br {
+    display: none;
+  }
+  .hero-background {
+    min-height: 680px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
