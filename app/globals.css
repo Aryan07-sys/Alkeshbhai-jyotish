@@ -18,6 +18,10 @@ html {
   scroll-behavior: smooth;
 }
 
+[id] {
+  scroll-margin-top: 5rem;
+}
+
 body {
   margin: 0;
   background: var(--cream);
@@ -33,6 +37,12 @@ h1, h2, h3, h4 {
 
 button, a {
   -webkit-tap-highlight-color: transparent;
+}
+
+input,
+select,
+textarea {
+  font-size: 16px;
 }
 
 ::selection {
@@ -91,7 +101,13 @@ button, a {
     display: none;
   }
   .hero-background {
-    min-height: 680px;
+    min-height: 600px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-background .gold-button {
+    padding-inline: 18px;
   }
 }
 

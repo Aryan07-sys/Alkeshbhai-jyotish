@@ -151,7 +151,7 @@ export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <main className="overflow-hidden">
+    <main className="min-h-screen overflow-x-clip">
 
       {/* NAVIGATION */}
 
@@ -228,7 +228,7 @@ export default function Home() {
 
       <section
         id="home"
-        className="hero-background relative flex min-h-[620px] items-center lg:min-h-[690px]"
+        className="hero-background relative flex min-h-[600px] items-center lg:min-h-[690px]"
       >
         <div className="mx-auto w-full max-w-[1540px] px-6 pb-20 pt-10 lg:px-16 lg:pt-12">
 
@@ -246,18 +246,18 @@ export default function Home() {
               </span>
             </div>
 
-            <h1 className="text-5xl leading-[1.02] text-[#32170f] md:text-6xl lg:text-[68px]">
-              Expert Astrological<br />Guidance for a<br /><em className="text-[#8b4e0b]">Better Life</em>
+            <h1 className="text-4xl leading-[1.04] text-[#32170f] sm:text-5xl md:text-6xl lg:text-[68px]">
+              Expert Astrological<br /> Guidance for a<br /> <em className="text-[#8b4e0b]">Better Life</em>
             </h1>
 
-            <p className="mt-7 max-w-[510px] text-lg leading-[1.55] text-[#62564b]">
+            <p className="mt-6 max-w-[510px] text-base leading-7 text-[#62564b] sm:mt-7 sm:text-lg sm:leading-[1.55]">
               Discover personalized Vedic astrology guidance
               for love, marriage, career, business and
               life's important decisions.
             </p>
 
-            <div className="mt-9 flex flex-wrap gap-4">
-              <a href="#contact" className="gold-button">
+            <div className="mt-7 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:gap-4">
+              <a href="#contact" className="gold-button w-full sm:w-auto">
                 Book Consultation
                 <ArrowRight size={17} />
               </a>
@@ -266,7 +266,7 @@ export default function Home() {
                 href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-[#b98235] px-6 py-3 text-sm font-medium text-[#94682f] transition hover:bg-[#b98235] hover:text-white"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#b98235] px-6 py-3 text-sm font-medium text-[#94682f] transition hover:bg-[#b98235] hover:text-white sm:w-auto"
               >
                 <MessageCircle size={17} />
                 Chat on WhatsApp
@@ -294,19 +294,19 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="flex items-center justify-center gap-4 px-3 py-4 text-left md:py-5"
+              className="flex flex-col items-center justify-center gap-2 px-2 py-4 text-center sm:flex-row sm:gap-4 sm:px-3 sm:text-left md:py-5"
             >
               <item.icon
-                size={48}
+                size={34}
                 strokeWidth={1.5}
-                className="text-[#b98235]"
+                className="shrink-0 text-[#b98235] sm:h-10 sm:w-10 md:h-12 md:w-12"
               />
 
-              <div><span className="block font-serif text-3xl font-semibold leading-none text-[#32170f]">
+              <div><span className="block font-serif text-2xl font-semibold leading-none text-[#32170f] sm:text-3xl">
                 {item.title}
               </span>
 
-              <span className="mt-1 block text-sm text-[#33231c]">
+              <span className="mt-1 block text-xs leading-5 text-[#33231c] sm:text-sm">
                 {item.subtitle}
               </span></div>
             </motion.div>
@@ -318,16 +318,16 @@ export default function Home() {
 
       <section
         id="services"
-        className="bg-[#fbf8f1] px-5 py-24 lg:px-12"
+        className="bg-[#fbf8f1] px-5 py-14 sm:py-20 lg:px-12 lg:py-24"
       >
         <div className="mx-auto max-w-[1250px]">
 
-          <div className="mb-14 text-center">
+          <div className="mb-10 text-center sm:mb-14">
             <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#b98235]">
               Our Expertise
             </span>
 
-            <h2 className="mt-4 text-4xl text-[#422e22] md:text-5xl">
+            <h2 className="mt-4 text-3xl leading-tight text-[#422e22] sm:text-4xl md:text-5xl">
               Comprehensive Vedic Solutions
             </h2>
 
@@ -347,7 +347,7 @@ export default function Home() {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.07 }}
                 whileHover={{ y: -5 }}
-                className="group rounded-2xl border border-[#eadbc5] bg-[#fffdf8] p-7 transition-shadow duration-300 hover:shadow-xl hover:shadow-[#b98235]/10"
+                className="group rounded-2xl border border-[#eadbc5] bg-[#fffdf8] p-6 transition-shadow duration-300 hover:shadow-xl hover:shadow-[#b98235]/10 sm:p-7"
               >
                 <service.icon
                   size={33}
@@ -375,20 +375,18 @@ export default function Home() {
       
       {/* ZODIAC SECTION */}
 
-      export default function Home() 
-
         <section
           id="zodiac"
-          className="bg-[#fffdf8] px-5 py-24 lg:px-12"
+          className="bg-[#fffdf8] px-5 py-14 sm:py-20 lg:px-12 lg:py-24"
         >
           <div className="mx-auto max-w-[1250px]">
 
-            <div className="mb-14 text-center">
+            <div className="mb-10 text-center sm:mb-14">
               <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#b98235]">
                 Explore the Zodiac
               </span>
 
-              <h2 className="mt-4 text-4xl text-[#422e22] md:text-5xl">
+              <h2 className="mt-4 text-3xl leading-tight text-[#422e22] sm:text-4xl md:text-5xl">
                 The Twelve Zodiac Signs
               </h2>
 
@@ -397,7 +395,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-6">
               {zodiacSigns.map((sign, index) => (
                 <motion.div
                   key={sign.name}
@@ -406,7 +404,7 @@ export default function Home() {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.05 }}
                   whileHover={{ y: -5 }}
-                  className="group rounded-2xl border border-[#eadbc5] bg-[#fbf8f1] p-5 text-center transition-shadow hover:shadow-lg hover:shadow-[#b98235]/10"
+                  className="group rounded-2xl border border-[#eadbc5] bg-[#fbf8f1] p-4 text-center transition-shadow hover:shadow-lg hover:shadow-[#b98235]/10 sm:p-5"
                 >
                   <div className="mb-4 flex justify-center">
                     <span className="flex h-16 w-16 items-center justify-center rounded-full border border-[#d8bd91] text-4xl text-[#b98235] transition group-hover:bg-[#b98235] group-hover:text-white">
@@ -433,9 +431,9 @@ export default function Home() {
 
 <section
   id="about"
-  className="relative overflow-hidden bg-[#fffdf8] px-6 py-24 lg:px-16"
+  className="relative overflow-hidden bg-[#fffdf8] px-5 py-14 sm:px-6 sm:py-20 lg:px-16 lg:py-24"
 >
-  <div className="mx-auto grid max-w-[1250px] items-center gap-16 lg:grid-cols-2">
+  <div className="mx-auto grid max-w-[1250px] items-center gap-12 lg:grid-cols-2 lg:gap-16">
 
     {/* PORTRAIT */}
 
@@ -452,12 +450,12 @@ export default function Home() {
         <img
           src="/images/astrologer.png"
           alt="Vedic astrologer"
-          className="h-[520px] w-full object-cover object-center"
+          className="h-[360px] w-full object-cover object-center sm:h-[440px] lg:h-[520px]"
         />
       </div>
 
-      <div className="absolute -bottom-7 -right-5 rounded-2xl border border-[#e5d1ad] bg-[#fffdf8] px-7 py-5 shadow-lg">
-        <p className="font-serif text-3xl text-[#a47739]">
+      <div className="absolute -bottom-5 right-2 rounded-2xl border border-[#e5d1ad] bg-[#fffdf8] px-5 py-3 shadow-lg sm:-bottom-7 sm:-right-3 sm:px-7 sm:py-5">
+        <p className="font-serif text-2xl text-[#a47739] sm:text-3xl">
           15+
         </p>
         <p className="text-xs text-[#827466]">
@@ -481,7 +479,7 @@ export default function Home() {
         </span>
       </div>
 
-      <h2 className="max-w-xl text-5xl leading-tight text-[#422e22] md:text-6xl">
+      <h2 className="max-w-xl text-4xl leading-tight text-[#422e22] sm:text-5xl md:text-6xl">
         Meet Your Astrologer
       </h2>
 
@@ -532,16 +530,16 @@ export default function Home() {
 
 <section
   id="kundli"
-  className="bg-[#fbf8f1] px-5 py-24 lg:px-12"
+  className="bg-[#fbf8f1] px-5 py-14 sm:py-20 lg:px-12 lg:py-24"
 >
   <div className="mx-auto max-w-[1250px]">
 
-    <div className="mb-14 text-center">
+    <div className="mb-10 text-center sm:mb-14">
       <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#b98235]">
         Your Birth Chart
       </span>
 
-      <h2 className="mt-4 text-4xl text-[#422e22] md:text-5xl">
+      <h2 className="mt-4 text-3xl leading-tight text-[#422e22] sm:text-4xl md:text-5xl">
         Discover Your Personalized Kundli
       </h2>
 
@@ -551,7 +549,7 @@ export default function Home() {
       </p>
     </div>
 
-    <div className="grid items-center gap-12 lg:grid-cols-2">
+    <div className="grid items-center gap-8 sm:gap-12 lg:grid-cols-2">
 
       {/* KUNDLI IMAGE */}
 
@@ -565,7 +563,7 @@ export default function Home() {
         <img
           src="/images/kundli-art.png"
           alt="Traditional Vedic Kundli birth chart illustration"
-          className="h-[440px] w-full object-cover"
+          className="h-[280px] w-full object-cover sm:h-[360px] lg:h-[440px]"
         />
       </motion.div>
 
@@ -576,7 +574,7 @@ export default function Home() {
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8 }}
-        className="rounded-3xl border border-[#eadbc5] bg-[#fffdf8] p-7 shadow-sm md:p-10"
+        className="rounded-3xl border border-[#eadbc5] bg-[#fffdf8] p-5 shadow-sm sm:p-7 md:p-10"
       >
         <h3 className="text-3xl text-[#422e22]">
           Request Your Kundli
@@ -683,6 +681,8 @@ Please let me know the consultation process and charges.
         </form>
       </motion.div>
     </div>
+  </div>
+</section>
 
 
 
@@ -690,16 +690,16 @@ Please let me know the consultation process and charges.
 
 <section
   id="testimonials"
-  className="bg-[#fffdf8] px-5 py-24 lg:px-12"
+  className="bg-[#fffdf8] px-5 py-14 sm:py-20 lg:px-12 lg:py-24"
 >
   <div className="mx-auto max-w-[1250px]">
 
-    <div className="mb-12 text-center">
+    <div className="mb-9 text-center sm:mb-12">
       <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#b98235]">
         Client Experiences
       </span>
 
-      <h2 className="mt-4 text-4xl text-[#422e22] md:text-5xl">
+      <h2 className="mt-4 text-3xl leading-tight text-[#422e22] sm:text-4xl md:text-5xl">
         Your Experience Matters
       </h2>
 
@@ -709,13 +709,13 @@ Please let me know the consultation process and charges.
       </p>
     </div>
 
-    <div className="mx-auto max-w-2xl rounded-3xl border border-[#e8d9c2] bg-[#fbf8f1] px-8 py-12 text-center">
+    <div className="mx-auto max-w-2xl rounded-3xl border border-[#e8d9c2] bg-[#fbf8f1] px-5 py-8 text-center sm:px-8 sm:py-12">
 
       <div className="mb-5 text-4xl text-[#b98235]">
         ✦
       </div>
 
-      <h3 className="text-3xl text-[#422e22]">
+      <h3 className="text-2xl leading-tight text-[#422e22] sm:text-3xl">
         Have You Consulted With Us?
       </h3>
 
@@ -735,12 +735,9 @@ Please let me know the consultation process and charges.
       </a>
 
     </div>
-  </div>
-</section>
-
     {/* FEATURES */}
 
-    <div className="mt-14 grid gap-5 border-t border-[#eadbc5] pt-10 sm:grid-cols-3">
+    <div className="mt-10 grid gap-8 border-t border-[#eadbc5] pt-8 sm:mt-14 sm:grid-cols-3 sm:gap-5 sm:pt-10">
 
       {[
         {
@@ -785,9 +782,9 @@ Please let me know the consultation process and charges.
 
 <section
   id="contact"
-  className="bg-[#fbf8f1] px-5 pb-24 pt-8 lg:px-12"
+  className="bg-[#fbf8f1] px-5 pb-14 pt-10 sm:pb-20 sm:pt-14 lg:px-12 lg:py-24"
 >
-  <div className="mx-auto grid max-w-[1250px] items-center gap-14 lg:grid-cols-2">
+  <div className="mx-auto grid max-w-[1250px] items-center gap-10 lg:grid-cols-2 lg:gap-14">
 
     {/* LEFT CONTENT */}
 
@@ -801,7 +798,7 @@ Please let me know the consultation process and charges.
         Get In Touch
       </span>
 
-      <h2 className="mt-5 text-5xl leading-tight text-[#422e22] md:text-6xl">
+      <h2 className="mt-5 text-4xl leading-tight text-[#422e22] sm:text-5xl md:text-6xl">
         Book Your Consultation
       </h2>
 
@@ -811,7 +808,7 @@ Please let me know the consultation process and charges.
         important life questions.
       </p>
 
-      <div className="mt-10 space-y-7">
+      <div className="mt-8 space-y-6 sm:mt-10 sm:space-y-7">
 
         <div className="flex items-center gap-4">
           <MessageCircle className="text-[#b98235]" size={25} />
@@ -864,7 +861,7 @@ Please let me know the consultation process and charges.
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.8 }}
-      className="rounded-3xl border border-[#e8d9c2] bg-[#fffdf8] p-7 shadow-sm md:p-10"
+      className="rounded-3xl border border-[#e8d9c2] bg-[#fffdf8] p-5 shadow-sm sm:p-7 md:p-10"
     >
       <h3 className="text-3xl text-[#422e22]">
         Book an Appointment
@@ -994,7 +991,7 @@ Preferred Date: ${formData.get("date") || "Flexible"}
 
 <footer className="relative overflow-hidden border-t border-[#eadbc5] bg-[#fffdf8]">
 
-  <div className="mx-auto grid max-w-[1300px] gap-12 px-6 py-16 md:grid-cols-2 lg:grid-cols-4 lg:px-12">
+  <div className="mx-auto grid max-w-[1300px] gap-9 px-5 py-12 sm:px-6 sm:py-14 md:grid-cols-2 lg:grid-cols-4 lg:gap-12 lg:px-12 lg:py-16">
 
     {/* BRAND */}
 
@@ -1107,7 +1104,7 @@ Preferred Date: ${formData.get("date") || "Flexible"}
         All Rights Reserved.
       </p>
 
-      <div className="flex gap-5">
+      <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 md:justify-end">
         <a href="#contact" className="hover:text-[#b98235]">
           Privacy Policy
         </a>
